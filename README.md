@@ -1,4 +1,4 @@
-# Hi, There. This is Anower Hossain.
+# Anower Hossain.
 
 ### Software Engineer
 
